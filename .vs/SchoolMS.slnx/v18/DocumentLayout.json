@@ -1,0 +1,450 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\repos\\interfaces\\iguestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\repos\\interfaces\\iguestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\repos\\interfaces\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\repos\\interfaces\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\repos\\implementations\\guestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\repos\\implementations\\guestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\repos\\implementations\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\repos\\implementations\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\repos\\implementations\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\repos\\implementations\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\models\\departement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\models\\departement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\dtos\\staffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\dtos\\staffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\dtos\\deptdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\dtos\\deptdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\controllers\\departementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\controllers\\departementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\dtos\\guestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\dtos\\guestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\schoolms.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\schoolms.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\migrations\\20261228083457_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\migrations\\20261228083457_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\repos\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\repos\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\schoolms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\schoolms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\migrations\\20261229170644_makeroomnumberoptional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\migrations\\20261229170644_makeroomnumberoptional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|c:\\users\\dola\\source\\repos\\schoolms\\schoolms\\migrations\\20261229170335_fixroomnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA232EA-28E6-DB1E-216D-B29ECDFEF5AF}|SchoolMS\\SchoolMS.csproj|solutionrelative:schoolms\\migrations\\20261229170335_fixroomnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGuestRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Interfaces\\IGuestRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Repos\\Interfaces\\IGuestRepo.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Interfaces\\IGuestRepo.cs",
+              "RelativeToolTip": "SchoolMS\\Repos\\Interfaces\\IGuestRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T18:19:02.14Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GuestRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Implementations\\GuestRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Repos\\Implementations\\GuestRepo.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Implementations\\GuestRepo.cs",
+              "RelativeToolTip": "SchoolMS\\Repos\\Implementations\\GuestRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T17:15:23.255Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GuestController.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\GuestController.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Controllers\\GuestController.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\GuestController.cs",
+              "RelativeToolTip": "SchoolMS\\Controllers\\GuestController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAqwGUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T09:14:48.613Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Implementations\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Repos\\Implementations\\GenericRepo.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Implementations\\GenericRepo.cs",
+              "RelativeToolTip": "SchoolMS\\Repos\\Implementations\\GenericRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:38:50.153Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Deptdto.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Dtos\\Deptdto.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Dtos\\Deptdto.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Dtos\\Deptdto.cs",
+              "RelativeToolTip": "SchoolMS\\Dtos\\Deptdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:58:38.209Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\DbContext.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Models\\DbContext.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\DbContext.cs",
+              "RelativeToolTip": "SchoolMS\\Models\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:14:52.605Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Departement.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Departement.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Models\\Departement.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Departement.cs",
+              "RelativeToolTip": "SchoolMS\\Models\\Departement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:08:21.533Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Models\\Room.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Room.cs",
+              "RelativeToolTip": "SchoolMS\\Models\\Room.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:10:02.026Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Implementations\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Repos\\Implementations\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Implementations\\UnitOfWork.cs",
+              "RelativeToolTip": "SchoolMS\\Repos\\Implementations\\UnitOfWork.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:44:55.447Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "SchoolMS\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:56:50.566Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "staffDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Dtos\\staffDto.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Dtos\\staffDto.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Dtos\\staffDto.cs",
+              "RelativeToolTip": "SchoolMS\\Dtos\\staffDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T09:04:53.882Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Guest.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Models\\Guest.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Guest.cs",
+              "RelativeToolTip": "SchoolMS\\Models\\Guest.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:04:05.539Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IGenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Interfaces\\IGenericRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Repos\\Interfaces\\IGenericRepo.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Interfaces\\IGenericRepo.cs",
+              "RelativeToolTip": "SchoolMS\\Repos\\Interfaces\\IGenericRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:36:22.922Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "departementController.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\departementController.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Controllers\\departementController.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\departementController.cs",
+              "RelativeToolTip": "SchoolMS\\Controllers\\departementController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:56:39.773Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20261229170644_MakeRoomNumberOptional.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Migrations\\20261229170644_MakeRoomNumberOptional.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Migrations\\20261229170644_MakeRoomNumberOptional.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Migrations\\20261229170644_MakeRoomNumberOptional.cs",
+              "RelativeToolTip": "SchoolMS\\Migrations\\20261229170644_MakeRoomNumberOptional.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T17:06:44.777Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GuestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Dtos\\GuestDto.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Dtos\\GuestDto.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Dtos\\GuestDto.cs",
+              "RelativeToolTip": "SchoolMS\\Dtos\\GuestDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T09:15:14.011Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20261229170335_FixRoomNumber.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Migrations\\20261229170335_FixRoomNumber.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Migrations\\20261229170335_FixRoomNumber.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Migrations\\20261229170335_FixRoomNumber.cs",
+              "RelativeToolTip": "SchoolMS\\Migrations\\20261229170335_FixRoomNumber.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T17:03:35.398Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Program.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Program.cs",
+              "RelativeToolTip": "SchoolMS\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:29:49.994Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "SchoolMS\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T09:02:37.5Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SchoolMS.http",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\SchoolMS.http",
+              "RelativeDocumentMoniker": "SchoolMS\\SchoolMS.http",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\SchoolMS.http",
+              "RelativeToolTip": "SchoolMS\\SchoolMS.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-29T15:44:38.255Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20261228083457_init.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Migrations\\20261228083457_init.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Migrations\\20261228083457_init.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Migrations\\20261228083457_init.cs",
+              "RelativeToolTip": "SchoolMS\\Migrations\\20261228083457_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:34:57.891Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\appsettings.json",
+              "RelativeDocumentMoniker": "SchoolMS\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\appsettings.json",
+              "RelativeToolTip": "SchoolMS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-28T08:30:57.944Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Staff.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Models\\Staff.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Models\\Staff.cs",
+              "RelativeToolTip": "SchoolMS\\Models\\Staff.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:07:45.446Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "SchoolMS\\Repos\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\Repos\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "SchoolMS\\Repos\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T08:43:03.779Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SchoolMS.csproj",
+              "DocumentMoniker": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\SchoolMS.csproj",
+              "RelativeDocumentMoniker": "SchoolMS\\SchoolMS.csproj",
+              "ToolTip": "C:\\Users\\Dola\\source\\repos\\SchoolMS\\SchoolMS\\SchoolMS.csproj",
+              "RelativeToolTip": "SchoolMS\\SchoolMS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-28T08:18:58.622Z",
+              "OwnerCaption": "SchoolMS.csproj"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
